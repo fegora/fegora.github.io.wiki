@@ -1,8 +1,8 @@
 ## API
 * Generalidades
 * [Autenticación](Autenticación)
-  * [Solicitar Token](Solicitar Token)
-  * [Renovar Token](Renovar Token)
+  * [Solicitar Token](Solicitar-Token)
+  * [Renovar Token](Renovar-Token)
 
 ### Creación de DTE
 * Estructura JSON del DTE
