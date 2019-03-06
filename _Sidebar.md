@@ -3,7 +3,7 @@
 * Autenticación
   * Solicitar Token
   * Renovar Token
-* DTE
+### DTE
   * Estructura JSON del DTE
   * Creación DTE
     * Factura Comercial
