@@ -6,9 +6,10 @@
 * DTE
   * Estructura JSON del DTE
   * Creación DTE
-    * Crear Factura Comercial
-    * Crear Factura Cambiaria
-    * Crear Factura Especial
-    * Crear Nota de Crédito
-    * Crear Nota de Débito
+    * Factura Comercial
+    * Factura Cambiaria
+    * Factura Especial
+    * Nota de Crédito
+    * Nota de Débito
+  * Contingencias
   * Anualar DTE
