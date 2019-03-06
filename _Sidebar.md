@@ -4,8 +4,7 @@
   * Solicitar Token
   * Renovar Token
 
-### DTE
-
+### Creación de DTE
 * Estructura JSON del DTE
 * Creación DTE
   * Factura Comercial
@@ -13,5 +12,5 @@
   * Factura Especial
   * Nota de Crédito
   * Nota de Débito
-* Contingencias
-* Anualar DTE
+### Creación de DTE
+### Anulación de DTE
