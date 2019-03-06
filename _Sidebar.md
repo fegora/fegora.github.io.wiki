@@ -5,9 +5,9 @@
   * [Renovar Token](Renovar-Token)
 
 ### Creación de DTE
-* Estructura JSON del DTE
-* Creación DTE
-  * Factura Comercial
+* [Estructura JSON del DTE](Estructura-DTE)
+* [Creación DTE] (Creación-DTE)
+  * [Factura Comercial](Factura-Comercial)
   * Factura Cambiaria
   * Factura Especial
   * Nota de Crédito
