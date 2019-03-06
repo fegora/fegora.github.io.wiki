@@ -12,5 +12,5 @@
   * Factura Especial
   * Nota de Crédito
   * Nota de Débito
-### Creación de DTE
-### Anulación de DTE
+### Contingencias
+### Anulación
