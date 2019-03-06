@@ -1,3 +1,4 @@
+# `POST /token`
 Para solicitar un token, debe hacer una solicitud `POST` con su usuario y contraseña al endpoint **https://api.fegora.com/token**
 
 ### HEADERS
