@@ -1,6 +1,6 @@
 ## API
 * Generalidades
-* [Autenticación](Autenticacion)
+* [Autenticación](Autenticación)
   * Solicitar Token
   * Renovar Token
 
