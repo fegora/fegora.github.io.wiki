@@ -8,6 +8,10 @@
 | `fechaEmision` | Fecha de emisión del documento.  | NO | fecha y hora actual |  `"fecha" : "2019-03-06"`, `"fecha" : "2019-03-06T08:22"`, `"fecha" : "2019-03-06T08:22:26"` |
 | `idDteOriginal` | Identificador del documento original (emitido anteriormente) al que hace referencia este documento. Este campo es **requerido** sólamente cuando el campo `tipo` es: `notaCredito` o `notaDebito`  | **SI** (cuando `tipo` es: `notaCredito` o `notaDebito`)  |  | `"idDteOriginal" : "A3F92542-FB03-47C4-BFC4-FC1BF27E93BD"` |
 | `items[]` | Listado de items (detalle de productos) del documento. **Debe haber por lo menos un item** en el documento. Más adelante se describe la estructura de un item. | **SI**  | | `"items" : [ {...}]` |
+| `receptor` | Nodo que contiene la información del receptor del documento. | **SI**  | | `"receptor" : {...}` |
+| `receptor.id` | Identificador del cliente. En general acá debe incluir el **NIT** del receptor. En caso de ser un extranjero, se considera válido el número de pasaporte. En último caso, se aceptará el valor `"CF"` | **SI**  | | `"id" : "2525124K"` |
+| `receptor.nombre` | Nombre del receptor. | **SI**  |  | `"nombre" : "Distribuidora DeTodo, Sociedad Anonima"` |
+| `receptor.direccionCorreoElectronico` | Dirección de correo electrónico del Receptor. | NO  |  | `"direccionCorreoElectronico" : "info@distribuidoradetodo.com"` |
 
 ## Item
 A continuación se describe la estructura de un *item*. Los items son los objetos que se encuentran en el nodo `items` del DTE.
