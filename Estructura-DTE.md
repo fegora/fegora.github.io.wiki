@@ -35,19 +35,26 @@ A continuación se hace una descripciónde los campos a enviar del DTE
 |**Descripción**|Identificador del documento original (emitido anteriormente) al que hace referencia este documento. Este campo es **requerido** sólamente cuando el campo `tipo` es: `notaCredito` o `notaDebito`. |
 |**Valores posibles**|El valor del campo `id` del elemento original.|
 |**Obligatorio**|**SI** (cuando `tipo` es: `notaCredito` o `notaDebito`)|
-|**Por defecto**|La fecha actual en la que se reciba la petición|
+|**Por defecto**||
 |**Ejemplo**|`"idDteOriginal" : "A3F92542-FB03-47C4-BFC4-FC1BF27E93BD"`|
 
+## `items[]`
+|||
+|-----|-----|
+|**Descripción**|Listado de items (detalle de productos) del documento. **Debe haber por lo menos un item** en el documento. Más adelante se describe la estructura de un item. |
+|**Valores posibles**|Un array de objetos tipo `item`|
+|**Obligatorio**|**SI**|
+|**Por defecto**||
+|**Ejemplo**|`"items" : [ {...}]`|
 
 
-| `idDteOriginal` | Identificador del documento original (emitido anteriormente) al que hace referencia este documento. Este campo es **requerido** sólamente cuando el campo `tipo` es: `notaCredito` o `notaDebito`  | **SI** (cuando `tipo` es: `notaCredito` o `notaDebito`)  |  | `"idDteOriginal" : "A3F92542-FB03-47C4-BFC4-FC1BF27E93BD"` |
 | `items[]` | Listado de items (detalle de productos) del documento. **Debe haber por lo menos un item** en el documento. Más adelante se describe la estructura de un item. | **SI**  | | `"items" : [ {...}]` |
 | `receptor` | Nodo que contiene la información del receptor del documento. | **SI**  | | `"receptor" : {...}` |
 | `receptor.id` | Identificador del cliente. En general acá debe incluir el **NIT** del receptor. En caso de ser un extranjero, se considera válido el número de pasaporte. En último caso, se aceptará el valor `"CF"` | **SI**  | | `"id" : "2525124K"` |
 | `receptor.nombre` | Nombre del receptor. | **SI**  |  | `"nombre" : "Distribuidora DeTodo, Sociedad Anonima"` |
 | `receptor.direccionCorreoElectronico` | Dirección de correo electrónico del Receptor. | NO  |  | `"direccionCorreoElectronico" : "info@distribuidoradetodo.com"` |
 
-## Item
+# Item
 A continuación se describe la estructura de un *item*. Los items son los objetos que se encuentran en el nodo `items` del DTE.
 
 | Campo | Descripción | Obligatorio | Valor por defecto | Ejemplo (s) |
