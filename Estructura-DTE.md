@@ -1,10 +1,8 @@
-# Descripción de estructura (JSON) a enviar
-
-## Dte (Documento Tributario Electrónico)
+# Dte (Documento Tributario Electrónico)
 
 A continuación se hace una descripciónde los campos a enviar del DTE
 
-### `tipo`
+## `tipo`
 |||
 |-----|-----|
 |**Descripción**|Tipo de documento a crear. |
@@ -13,23 +11,35 @@ A continuación se hace una descripciónde los campos a enviar del DTE
 |**Valor por defecto**|`"factura"`|
 |**Ejemplo**|`"tipo" : "facturaEspecial"`|
 
-### `moneda`
+## `moneda`
 |||
 |-----|-----|
 |**Descripción**|Moneda del documento. |
 |**Valores posibles**|código existente en el listado oficial [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217#Active_codes). La moneda también debe ser soportada por el API en cuanto al mantenimiento de su tipo de cambio. Actualmente soportamos sólamente `GTQ` (Quetzales) y `USD` (dólares).|
 |**Obligatorio**|NO|
 |**Por defecto**|`"GTQ"`|
+|**Ejemplo**|`"moneda" : "USD"`|
+
+## `fechaEmision`
+|||
+|-----|-----|
+|**Descripción**|Fecha de emisión del documento. |
+|**Valores posibles**|Fecha válida en el formato `yyyy-MM-dd` o `yyyy-MM-ddTHH:mm` o `yyyy-MM-ddTHH:mm:ss`|
+|**Obligatorio**|NO|
+|**Por defecto**|La fecha actual en la que se reciba la petición|
+|**Ejemplo**|`"fecha" : "2019-03-06"` <br/>`"fecha" : "2019-03-06T08:22"` <br/>`"fecha" : "2019-03-06T08:22:26"`|
+
+## `idDteOriginal`
+|||
+|-----|-----|
+|**Descripción**|Identificador del documento original (emitido anteriormente) al que hace referencia este documento. Este campo es **requerido** sólamente cuando el campo `tipo` es: `notaCredito` o `notaDebito`. |
+|**Valores posibles**|El valor del campo `id` del elemento original.|
+|**Obligatorio**|**SI** (cuando `tipo` es: `notaCredito` o `notaDebito`)|
+|**Por defecto**|La fecha actual en la que se reciba la petición|
+|**Ejemplo**|`"idDteOriginal" : "A3F92542-FB03-47C4-BFC4-FC1BF27E93BD"`|
 
 
 
-
-
-| Campo | Descripción | Obligatorio | Valor por defecto | Ejemplo (s) |
-| ------ | ------ | :------: | :------: | ------ |
-| `tipo` | Tipo de documento a crear. Valores posibles:  `factura`, `facturaEspecial`, `notaCredito`, `notaDebito`, `notaAbono`, `recibo`, `reciboDonacion`. *No se hace distinción entre mayúsculas y minúsculas*  | NO | `factura` | `"tipo" : "facturaEspecial"` |
-| `moneda` | Moneda del documento. Valores posibles: código existente en el listado oficial [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217#Active_codes). La moneda también debe ser soportada por el API en cuanto al mantenimiento de su tipo de cambio. Actualmente soportamos sólamente `GTQ` (Quetzales) y `USD` (dólares). *El valor debe ir en letras MAYÚSCULAS*  | NO | `GTQ` | `"moneda" : "GTQ"` |
-| `fechaEmision` | Fecha de emisión del documento.  | NO | fecha y hora actual |  `"fecha" : "2019-03-06"`, `"fecha" : "2019-03-06T08:22"`, `"fecha" : "2019-03-06T08:22:26"` |
 | `idDteOriginal` | Identificador del documento original (emitido anteriormente) al que hace referencia este documento. Este campo es **requerido** sólamente cuando el campo `tipo` es: `notaCredito` o `notaDebito`  | **SI** (cuando `tipo` es: `notaCredito` o `notaDebito`)  |  | `"idDteOriginal" : "A3F92542-FB03-47C4-BFC4-FC1BF27E93BD"` |
 | `items[]` | Listado de items (detalle de productos) del documento. **Debe haber por lo menos un item** en el documento. Más adelante se describe la estructura de un item. | **SI**  | | `"items" : [ {...}]` |
 | `receptor` | Nodo que contiene la información del receptor del documento. | **SI**  | | `"receptor" : {...}` |
