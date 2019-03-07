@@ -111,19 +111,67 @@ A continuación se hace una descripción de los campos a enviar del DTE
 
 
 ## Item
-A continuación se describe la estructura de un *item*. Los items son los objetos que se encuentran en el nodo `items` del DTE.
+A continuación se describe la estructura de un *item*. Los items son los objetos que se encuentran en el nodo [`items`](#items) del DTE.
 
-| Campo | Descripción | Obligatorio | Valor por defecto | Ejemplo (s) |
-| ------ | ------ | :------: | :------: | ------ |
-| `tipo` | Tipo del item. Puede ser `"bien"` o `"servicio"`. | NO  | `"bien"` *(1)* | `"tipo" : "servicio"` |
-| `unidadMedida` | Unidad de medida que aplica a la `cantidad` del bien o servicio. Se recomienda utilizar una de las siguientes: `"UNI"`(unidad), `"MTS"`(metros), `"MT2"`(metros cuadrados), `"MT3"`(metros cúbicos), `"KGS"`(kilogramos), `"LTS"`(litros), `"PAR"`(pares), `"CBZ"`(cabezas), `"PZA"`(piezas), `"KWT"`(kilovatios), `"JGO"`(juego), `"BAR"`(barriles). *Si desea incluir una unidad personalizada lo puede hacer, pero ésta debe tener una longitud máxima de **3** caracteres* | NO  | `"UNI"` *(1)* | `"unidadMedida" : "servicio"` |
-| `cantidad` | Cantidad de productos o servicios prestados. | NO  | 1 | `"cantidad" : 1` |
-| `descripcion` | Descripción del producto o servicio. | **SI**  |  | `"descripcion" : "Reparación y mantenimiento de motor"` |
-| `precioUnitario` | Precio del bien o servicio. Este valor **debe incluir IVA** (*salvo excepciones explicadas más adelante*). Si incluye el campo `descuento`, el `precioUnitario` **no** debe incluir la aplicación del descuento. Estos cálculos se realizan automáticamente por el API. | **SI**  |  | `"precioUnitario" : 500` |
-| `descuento` | Descuento **discreto** (fijo, monto en moneda, no en porcentaje) a aplicar al bien o servicio. *Si desea incluir un porcentaje en el descuento, debe calcularlo en su sistema y pasar en este campo el resultado discreto.* | NO  | 0 | `"descuento" : 40` |
-| `datosAdicionales[]` | Listado de datos adicionales que desee incluir en un item. Más adelante se describe la estructura de un dato adicional. | NO | | `"datoAdicionales": [{...}]` |
+### `tipo`
+|||
+|-----|-----|
+|**Descripción**|Tipo del item. |
+|**Valores&nbsp;posibles**|`"bien"`, `"servicio"`|
+|**Obligatorio**|NO|
+|**Valor&nbsp;por&nbsp;defecto**|Valor configurado en la cuenta. Si no hay valor configurado, el valor por defecto será `bien`|
+|**Ejemplo**|`"tipo" : "servicio"`|
 
-*(1): Este "valor por defecto" también se puede configurar en su cuenta de emisor.*
+### `descripcion`
+|||
+|-----|-----|
+|**Descripción**|Descripción del producto o servicio. |
+|**Valores&nbsp;posibles**|Una cadena de caracteres con un máximo de longitud de 10000|
+|**Obligatorio**|**SI**|
+|**Valor&nbsp;por&nbsp;defecto**||
+|**Ejemplo**|`"descripcion" : "Reparación y mantenimiento de motor"`|
+
+### `cantidad`
+|||
+|-----|-----|
+|**Descripción**|Cantidad de productos o servicios prestados. |
+|**Valores&nbsp;posibles**|Número de hasta 6 decimales|
+|**Obligatorio**|NO|
+|**Valor&nbsp;por&nbsp;defecto**|1|
+|**Ejemplo**|`"cantidad" : "1000.123456"`|
+
+### `unidadMedida`
+|||
+|-----|-----|
+|**Descripción**|Unidad de medida que aplica a la `cantidad` del bien o servicio. |
+|**Valores&nbsp;posibles**|Se recomienda utilizar una de las siguientes: `"UNI"`(unidad), `"MTS"`(metros), `"MT2"`(metros cuadrados), `"MT3"`(metros cúbicos), `"KGS"`(kilogramos), `"LTS"`(litros), `"PAR"`(pares), `"CBZ"`(cabezas), `"PZA"`(piezas), `"KWT"`(kilovatios), `"JGO"`(juego), `"BAR"`(barriles). *Si desea incluir una unidad personalizada lo puede hacer, pero ésta debe tener una longitud máxima de **3** caracteres*|
+|**Obligatorio**|NO|
+|**Valor&nbsp;por&nbsp;defecto**|Valor configurado en la cuenta. Si no hay valor configurado, el valor por defecto será `bien`|
+|**Ejemplo**|`"unidadMedida" : "UNI"`|
+
+### `precioUnitario`
+|||
+|-----|-----|
+|**Descripción**|Precio del bien o servicio. Este valor **debe incluir IVA** (*salvo excepciones explicadas más adelante*). Si incluye el campo `descuento`, el `precioUnitario` **no** debe incluir la aplicación del descuento. Estos cálculos se realizan automáticamente por el API.|
+|**Obligatorio**|**SI**|
+|**Valor&nbsp;por&nbsp;defecto**||
+|**Ejemplo**|`"precioUnitario" : "500.4562"`|
+
+### `descuento`
+|||
+|-----|-----|
+|**Descripción**|Descuento **discreto** (fijo, monto en moneda, no en porcentaje) a aplicar al bien o servicio. *Si desea incluir un porcentaje en el descuento, debe calcularlo en su sistema y pasar en este campo el resultado discreto.*|
+|**Obligatorio**|NO|
+|**Valor&nbsp;por&nbsp;defecto**|0|
+|**Ejemplo**|`"descuento" : "20.1"`|
+
+### `datosAdicionales[]`
+|||
+|-----|-----|
+|**Descripción**|Array de objetos de tipo [datoAdicional](#dato-adicional) que desee incluir en un item. Más adelante se describe la estructura de un dato adicional.|
+|**Obligatorio**|NO|
+|**Valor&nbsp;por&nbsp;defecto**||
+|**Ejemplo**|`"datosAdicionales" : [{...}]`|
 
 ## Dato Adicional
 A continuación se describe la estructura de un *datoAdicional*. Los datosAdicionales son los objetos que se encuentran en el nodo `datosAdiciones` del DTE o bien de un ITEM en particular.
