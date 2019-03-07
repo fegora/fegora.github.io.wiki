@@ -6,45 +6,45 @@ A continuación se hace una descripciónde los campos a enviar del DTE
 |||
 |-----|-----|
 |**Descripción**|Tipo de documento a crear. |
-|**Valores posibles**|`factura`, `facturaEspecial`, `notaCredito`, `notaDebito`, `notaAbono`, `recibo`, `reciboDonacion`|
+|**Valores&nbsp;posibles**|`factura`, `facturaEspecial`, `notaCredito`, `notaDebito`, `notaAbono`, `recibo`, `reciboDonacion`|
 |**Obligatorio**|NO|
-|**Valor por defecto**|`"factura"`|
+|**Valor&nbsp;por&nbsp;defecto**|`"factura"`|
 |**Ejemplo**|`"tipo" : "facturaEspecial"`|
 
 ## `moneda`
 |||
 |-----|-----|
 |**Descripción**|Moneda del documento. |
-|**Valores posibles**|código existente en el listado oficial [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217#Active_codes). La moneda también debe ser soportada por el API en cuanto al mantenimiento de su tipo de cambio. Actualmente soportamos sólamente `GTQ` (Quetzales) y `USD` (dólares).|
+|**Valores&nbsp;posibles**|código existente en el listado oficial [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217#Active_codes). La moneda también debe ser soportada por el API en cuanto al mantenimiento de su tipo de cambio. Actualmente soportamos sólamente `GTQ` (Quetzales) y `USD` (dólares).|
 |**Obligatorio**|NO|
-|**Por defecto**|`"GTQ"`|
+|**Valor&nbsp;por&nbsp;defecto**|`"GTQ"`|
 |**Ejemplo**|`"moneda" : "USD"`|
 
 ## `fechaEmision`
 |||
 |-----|-----|
 |**Descripción**|Fecha de emisión del documento. |
-|**Valores posibles**|Fecha válida en el formato `yyyy-MM-dd` o `yyyy-MM-ddTHH:mm` o `yyyy-MM-ddTHH:mm:ss`|
+|**Valores&nbsp;posibles**|Fecha válida en el formato `yyyy-MM-dd` o `yyyy-MM-ddTHH:mm` o `yyyy-MM-ddTHH:mm:ss`|
 |**Obligatorio**|NO|
-|**Por defecto**|La fecha actual en la que se reciba la petición|
+|**Valor por&nbsp;defecto**|La fecha actual en la que se reciba la petición|
 |**Ejemplo**|`"fecha" : "2019-03-06"` <br/>`"fecha" : "2019-03-06T08:22"` <br/>`"fecha" : "2019-03-06T08:22:26"`|
 
 ## `idDteOriginal`
 |||
 |-----|-----|
 |**Descripción**|Identificador del documento original (emitido anteriormente) al que hace referencia este documento. Este campo es **requerido** sólamente cuando el campo `tipo` es: `notaCredito` o `notaDebito`. |
-|**Valores posibles**|El valor del campo `id` del elemento original.|
+|**Valores&nbsp;posibles**|El valor del campo `id` del elemento original.|
 |**Obligatorio**|**SI** (cuando `tipo` es: `notaCredito` o `notaDebito`)|
-|**Por defecto**||
+|**Valor&nbsp;por&nbsp;defecto**||
 |**Ejemplo**|`"idDteOriginal" : "A3F92542-FB03-47C4-BFC4-FC1BF27E93BD"`|
 
 ## `items[]`
 |||
 |-----|-----|
 |**Descripción**|Listado de items (detalle de productos) del documento. **Debe haber por lo menos un item** en el documento. Más adelante se describe la estructura de un [Item](#Item). |
-|**Valores posibles**|Un array de objetos tipo `item`|
+|**Valores&nbsp;posibles**|Un array de objetos tipo `item`|
 |**Obligatorio**|**SI**|
-|**Por defecto**||
+|**Valor&nbsp;por&nbsp;defecto**||
 |**Ejemplo**|`"items" : [ {...}]`|
 
 
