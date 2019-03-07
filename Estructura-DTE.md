@@ -175,14 +175,26 @@ A continuación se detallan los campos de un objeto dirección
 |**Valor&nbsp;por&nbsp;defecto**|Ciudad|
 |**Ejemplo**|`"direccion" : "8a Calle 8-54 Zona 21"`|
 
+
+#Catálogos y referencias adicionales
+
 ## Motivos de Excención de IVA
 La siguiente tabla muestra los posibles valores a indicar para la exención de IVA:
 
 |Código|Descripción|
 |-----|-----|
-|||
-|||
-|||
-|||
+|`LEY_IVA_ART7_NUM2`|Exenta del IVA (art. 7 núm. 2 Ley del IVA)|
+|`LEY_IVA_ART7_NUM4`|Exenta del IVA (art. 7 núm. 4 Ley del IVA)|
+|`LEY_IVA_ART7_NUM5`|Exenta del IVA (art. 7 núm. 5 Ley del IVA)|
+|`LEY_IVA_ART7_NUM9`|Exenta del IVA (art. 7 núm. 9 Ley del IVA)|
+|`LEY_IVA_ART7_NUM10`|Exenta del IVA (art. 7 núm. 10 Ley del IVA)|
+|`LEY_IVA_ART7_NUM13`|Exenta del IVA (art. 7 núm. 13 Ley del IVA)|
+|`LEY_IVA_ART7_NUM14`|Exenta del IVA (art. 7 núm. 14 Ley del IVA)|
+|`LEY_IVA_ART7_NUM15`|Exenta del IVA (art. 7 núm. 15 Ley del IVA)|
+|`LEY_IVA_ART8_NUM1`|Exenta del IVA (art. 8 núm. 1 Ley del IVA)|
+|`LEY_IVA_ART55`|Esta factura no incluye IVA (art. 55 Ley del IVA)|
+|`DEC_29_89`|No afecta al IVA (Decreto 29-89 Ley de Maquila)|
+|`DEC_65_89`|No afecta al IVA (Decreto 65-89 Ley de Zonas Francas)|
+
 
 
