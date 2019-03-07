@@ -32,20 +32,19 @@ A continuación se hace una descripción de los campos a enviar del DTE
 ### `esExentoIva`
 |||
 |-----|-----|
-|**Descripción**|Indica si el documento es exento del impuesto IVA. |
-|**Valores&nbsp;posibles**|`true` / `false`|
-|**Obligatorio**|NO|
-|**Valor por&nbsp;defecto**|Si la cuenta tiene la configuración `exentoIva`, este campo toma ese valor.|
-|**Ejemplo**|`exentoIva : true`|
-
-### `motivoExencionIva`
-|||
-|-----|-----|
 |**Descripción**|Si el campo `esExentoIva` es `true`, este campo indica el motivo de la excención de IVA. |
 |**Valores&nbsp;posibles**||
 |**Obligatorio**|NO|
 |**Valor por&nbsp;defecto**|Si la cuenta tiene la configuración `exentoIva`, este campo toma ese valor.|
-|**Ejemplo**|`exentoIva : true`|
+|**Ejemplo**|`"exentoIva" : true`|
+
+### `motivoExencionIva`
+|||
+|**Descripción**|Indica si el documento es exento del impuesto IVA. |
+|**Valores&nbsp;posibles**|Uno de los códigos de exención de la tabla [Motivos de excención de IVA](#motivos-de-excención-de-iva)|
+|**Obligatorio**|NO|
+|**Valor por&nbsp;defecto**|Si la cuenta tiene la configuración `exentoIva`, este campo toma ese valor.|
+|**Ejemplo**|`"motivoExencionIva" : "LEY_IVA_ART7_NUM5"`|
 
 ### `idDteOriginal`
 |||
