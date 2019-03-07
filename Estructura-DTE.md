@@ -4,7 +4,7 @@ A continuación se hace una descripciónde los campos a enviar del DTE
 
 ## `tipo`
 |||
-|-----|-----|
+|-----:|-----|
 |**Descripción**|Tipo de documento a crear. |
 |**Valores&nbsp;posibles**|`factura`, `facturaEspecial`, `notaCredito`, `notaDebito`, `notaAbono`, `recibo`, `reciboDonacion`|
 |**Obligatorio**|NO|
