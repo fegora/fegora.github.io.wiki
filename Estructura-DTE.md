@@ -41,7 +41,7 @@ A continuación se hace una descripciónde los campos a enviar del DTE
 ## `items[]`
 |||
 |-----|-----|
-|**Descripción**|Listado de items (detalle de productos) del documento. **Debe haber por lo menos un item** en el documento. Más adelante se describe la estructura de un item. |
+|**Descripción**|Listado de items (detalle de productos) del documento. **Debe haber por lo menos un item** en el documento. Más adelante se describe la estructura de un [Item](#Item). |
 |**Valores posibles**|Un array de objetos tipo `item`|
 |**Obligatorio**|**SI**|
 |**Por defecto**||
