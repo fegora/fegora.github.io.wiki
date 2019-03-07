@@ -1,6 +1,30 @@
 # Descripción de estructura (JSON) a enviar
 
 ## Dte (Documento Tributario Electrónico)
+
+A continuación se hace una descripciónde los campos a enviar del DTE
+
+### `tipo`
+|||
+|-----|-----|
+|**Descripción**|Tipo de documento a crear. |
+|**Valores posibles**|`factura`, `facturaEspecial`, `notaCredito`, `notaDebito`, `notaAbono`, `recibo`, `reciboDonacion`|
+|**Obligatorio**|NO|
+|**Valor por defecto**|`"factura"`|
+|**Ejemplo**|`"tipo" : "facturaEspecial"`|
+
+### `moneda`
+|||
+|-----|-----|
+|**Descripción**|Moneda del documento. |
+|**Valores posibles**|código existente en el listado oficial [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217#Active_codes). La moneda también debe ser soportada por el API en cuanto al mantenimiento de su tipo de cambio. Actualmente soportamos sólamente `GTQ` (Quetzales) y `USD` (dólares).|
+|**Obligatorio**|NO|
+|**Por defecto**|`"GTQ"`|
+
+
+
+
+
 | Campo | Descripción | Obligatorio | Valor por defecto | Ejemplo (s) |
 | ------ | ------ | :------: | :------: | ------ |
 | `tipo` | Tipo de documento a crear. Valores posibles:  `factura`, `facturaEspecial`, `notaCredito`, `notaDebito`, `notaAbono`, `recibo`, `reciboDonacion`. *No se hace distinción entre mayúsculas y minúsculas*  | NO | `factura` | `"tipo" : "facturaEspecial"` |
