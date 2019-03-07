@@ -13,7 +13,7 @@ A continuación se hace una descripción de los campos a enviar del DTE
 
 ### `moneda`
 |||
-|-----|-----|
+|-----:|-----|
 |**Descripción**|Moneda del documento. |
 |**Valores&nbsp;posibles**|código existente en el listado oficial [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217#Active_codes). La moneda también debe ser soportada por el API en cuanto al mantenimiento de su tipo de cambio. Actualmente soportamos sólamente `GTQ` (Quetzales) y `USD` (dólares).|
 |**Obligatorio**|NO|
@@ -22,7 +22,7 @@ A continuación se hace una descripción de los campos a enviar del DTE
 
 ### `fechaEmision`
 |||
-|-----|-----|
+|-----:|-----|
 |**Descripción**|Fecha de emisión del documento. |
 |**Valores&nbsp;posibles**|Fecha válida en el formato `yyyy-MM-dd` o `yyyy-MM-ddTHH:mm` o `yyyy-MM-ddTHH:mm:ss`|
 |**Obligatorio**|NO|
@@ -31,7 +31,7 @@ A continuación se hace una descripción de los campos a enviar del DTE
 
 ### `esExentoIva`
 |||
-|-----|-----|
+|-----:|-----|
 |**Descripción**|Indica si el documento está o no exento de IVA. Esta configuración la toma de la información de la cuenta. Pero si se indica en la llamada, el valor indicado es el que se toma. Si el valor de este campo es `true`, también debe incluir el campo [`motivoExcencionIva`](#motivoExencionIva) |
 |**Valores&nbsp;posibles**|`true` / `false`|
 |**Obligatorio**|NO|
@@ -40,7 +40,7 @@ A continuación se hace una descripción de los campos a enviar del DTE
 
 ### `motivoExencionIva`
 |||
-|-----|-----|
+|-----:|-----|
 |**Descripción**|Indica si el documento es exento del impuesto IVA. Si el valor del campo [`esExentoIva`](#esExentoIva) es `true`, debe incluir el `motivoExcencionIva` obligatoriamente |
 |**Valores&nbsp;posibles**|Uno de los códigos de exención de la tabla [Motivos de excención de IVA](#motivos-de-excención-de-iva)|
 |**Obligatorio**|NO|
@@ -49,7 +49,7 @@ A continuación se hace una descripción de los campos a enviar del DTE
 
 ### `idDteOriginal`
 |||
-|-----|-----|
+|-----:|-----|
 |**Descripción**|Identificador del documento original (emitido anteriormente) al que hace referencia este documento. Este campo es **requerido** sólamente cuando el campo `tipo` es: `notaCredito` o `notaDebito`. |
 |**Valores&nbsp;posibles**|El valor del campo `id` del elemento original.|
 |**Obligatorio**|**SI** (cuando `tipo` es: `notaCredito` o `notaDebito`)|
@@ -58,7 +58,7 @@ A continuación se hace una descripción de los campos a enviar del DTE
 
 ### `items[]`
 |||
-|-----|-----|
+|-----:|-----|
 |**Descripción**|Listado de items (detalle de productos) del documento. **Debe haber por lo menos un item** en el documento. Más adelante se describe la estructura de un [Item](#Item). |
 |**Valores&nbsp;posibles**|Un array de objetos tipo `item`|
 |**Obligatorio**|**SI**|
@@ -67,42 +67,42 @@ A continuación se hace una descripción de los campos a enviar del DTE
 
 ### `receptor`
 |||
-|-----|-----|
+|-----:|-----|
 |**Descripción**|Nodo que contiene la información del receptor del documento. |
 |**Obligatorio**|**SI**|
 |**Ejemplo**|`"receptor" : {...}`|
 
 #### `receptor.id`
 |||
-|-----|-----|
+|-----:|-----|
 |**Descripción**|Identificador del cliente. En general acá debe incluir el **NIT** del receptor. En caso de ser un extranjero, se considera válido el número de pasaporte. En último caso, se aceptará el valor `"CF"`. |
 |**Obligatorio**|**SI**|
 |**Ejemplo**|`"id" : "2525124K"`|
 
 #### `receptor.nombre`
 |||
-|-----|-----|
+|-----:|-----|
 |**Descripción**|Nombre del receptor. |
 |**Obligatorio**|**SI**|
 |**Ejemplo**|`"nombre" : "Distribuidora DeTodo, Sociedad Anonima"`|
 
 #### `receptor.direccionCorreoElectronico`
 |||
-|-----|-----|
+|-----:|-----|
 |**Descripción**|Dirección de correo electrónico del Receptor. |
 |**Obligatorio**|NO|
 |**Ejemplo**|`"direccionCorreoElectronico" : "info@distribuidoradetodo.com"`|
 
 #### `receptor.direccion`
 |||
-|-----|-----|
+|-----:|-----|
 |**Descripción**|Objeto que contiene la dirección del receptor. Para ver el esquema vaya a [direccion](#direccion) |
 |**Obligatorio**|NO|
 |**Ejemplo**|`"direccion" : "{...}"`|
 
 ### `abonosPactados[]`
 |||
-|-----|-----|
+|-----:|-----|
 |**Descripción**|Listado de abonos pactados para una factura cambiaria. |
 |**Valores&nbsp;posibles**|Un array de objetos tipo [`abonoPactado`](#abonoPactado)|
 |**Obligatorio**|NO|
@@ -115,7 +115,7 @@ A continuación se describe la estructura de un *item*. Los items son los objeto
 
 ### `tipo`
 |||
-|-----|-----|
+|-----:|-----|
 |**Descripción**|Tipo del item. |
 |**Valores&nbsp;posibles**|`"bien"`, `"servicio"`|
 |**Obligatorio**|NO|
@@ -124,7 +124,7 @@ A continuación se describe la estructura de un *item*. Los items son los objeto
 
 ### `descripcion`
 |||
-|-----|-----|
+|-----:|-----|
 |**Descripción**|Descripción del producto o servicio. |
 |**Valores&nbsp;posibles**|Una cadena de caracteres con un máximo de longitud de 10000|
 |**Obligatorio**|**SI**|
@@ -133,7 +133,7 @@ A continuación se describe la estructura de un *item*. Los items son los objeto
 
 ### `cantidad`
 |||
-|-----|-----|
+|-----:|-----|
 |**Descripción**|Cantidad de productos o servicios prestados. |
 |**Valores&nbsp;posibles**|Número de hasta 6 decimales|
 |**Obligatorio**|NO|
@@ -142,7 +142,7 @@ A continuación se describe la estructura de un *item*. Los items son los objeto
 
 ### `unidadMedida`
 |||
-|-----|-----|
+|-----:|-----|
 |**Descripción**|Unidad de medida que aplica a la `cantidad` del bien o servicio. |
 |**Valores&nbsp;posibles**|Se recomienda utilizar una de las siguientes: `"UNI"`(unidad), `"MTS"`(metros), `"MT2"`(metros cuadrados), `"MT3"`(metros cúbicos), `"KGS"`(kilogramos), `"LTS"`(litros), `"PAR"`(pares), `"CBZ"`(cabezas), `"PZA"`(piezas), `"KWT"`(kilovatios), `"JGO"`(juego), `"BAR"`(barriles). *Si desea incluir una unidad personalizada lo puede hacer, pero ésta debe tener una longitud máxima de **3** caracteres*|
 |**Obligatorio**|NO|
@@ -151,7 +151,7 @@ A continuación se describe la estructura de un *item*. Los items son los objeto
 
 ### `precioUnitario`
 |||
-|-----|-----|
+|-----:|-----|
 |**Descripción**|Precio del bien o servicio. Este valor **debe incluir IVA** (*salvo excepciones explicadas más adelante*). Si incluye el campo `descuento`, el `precioUnitario` **no** debe incluir la aplicación del descuento. Estos cálculos se realizan automáticamente por el API.|
 |**Obligatorio**|**SI**|
 |**Valor&nbsp;por&nbsp;defecto**||
@@ -159,7 +159,7 @@ A continuación se describe la estructura de un *item*. Los items son los objeto
 
 ### `descuento`
 |||
-|-----|-----|
+|-----:|-----|
 |**Descripción**|Descuento **discreto** (fijo, monto en moneda, no en porcentaje) a aplicar al bien o servicio. *Si desea incluir un porcentaje en el descuento, debe calcularlo en su sistema y pasar en este campo el resultado discreto.*|
 |**Obligatorio**|NO|
 |**Valor&nbsp;por&nbsp;defecto**|0|
@@ -167,7 +167,7 @@ A continuación se describe la estructura de un *item*. Los items son los objeto
 
 ### `datosAdicionales[]`
 |||
-|-----|-----|
+|-----:|-----|
 |**Descripción**|Array de objetos de tipo [datoAdicional](#dato-adicional) que desee incluir en un item. Más adelante se describe la estructura de un dato adicional.|
 |**Obligatorio**|NO|
 |**Valor&nbsp;por&nbsp;defecto**||
@@ -189,7 +189,7 @@ A continuación se detallan los campos de un objeto dirección
 
 ### `pais`
 |||
-|-----|-----|
+|-----:|-----|
 |**Descripción**|Código del país de la dirección del receptor. |
 |**Valores&nbsp;posibles**|El código de país, según [ISO 3266](https://www.iban.com/country-codes) de 2 caracteres. |
 |**Obligatorio**|NO|
@@ -198,7 +198,7 @@ A continuación se detallan los campos de un objeto dirección
 
 ### `codigoPostal`
 |||
-|-----|-----|
+|-----:|-----|
 |**Descripción**|Código postal de la dirección del receptor. |
 |**Valores&nbsp;posibles**|Un array de objetos tipo `item`|
 |**Obligatorio**|**SI**|
@@ -207,7 +207,7 @@ A continuación se detallan los campos de un objeto dirección
 
 ### `departamento`
 |||
-|-----|-----|
+|-----:|-----|
 |**Descripción**|Departamento de la dirección del receptor. |
 |**Valores&nbsp;posibles**|Un nombre de departamento válido del país del receptor.|
 |**Obligatorio**|NO|
@@ -216,7 +216,7 @@ A continuación se detallan los campos de un objeto dirección
 
 ### `municipio`
 |||
-|-----|-----|
+|-----:|-----|
 |**Descripción**|Municipio de la dirección del receptor. |
 |**Valores&nbsp;posibles**|Un nombre de municipio válido del departamento del país del receptor.|
 |**Obligatorio**|NO|
