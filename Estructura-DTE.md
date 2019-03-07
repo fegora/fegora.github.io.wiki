@@ -100,6 +100,15 @@ A continuación se hace una descripción de los campos a enviar del DTE
 |**Obligatorio**|NO|
 |**Ejemplo**|`"direccion" : "{...}"`|
 
+### `abonosPactados[]`
+|||
+|-----|-----|
+|**Descripción**|Listado de abonos pactados para una factura cambiaria. |
+|**Valores&nbsp;posibles**|Un array de objetos tipo `abonoPactado`|
+|**Obligatorio**|NO|
+|**Valor&nbsp;por&nbsp;defecto**||
+|**Ejemplo**|`"abonosPactados" : [ {...}]`|
+
 
 ## Item
 A continuación se describe la estructura de un *item*. Los items son los objetos que se encuentran en el nodo `items` del DTE.
@@ -174,6 +183,28 @@ A continuación se detallan los campos de un objeto dirección
 |**Obligatorio**|NO|
 |**Valor&nbsp;por&nbsp;defecto**|Ciudad|
 |**Ejemplo**|`"direccion" : "8a Calle 8-54 Zona 21"`|
+
+
+## `abonoPactado`
+A continuación se muestran las propiedades disponibles para el objeto `abonoPactado`. Este objeto se utiliza en la propiedad [abonosPactados](#abonosPactados) del DTE. 
+
+### `numero`
+|||
+|-----|-----|
+|**Descripción**|Número del cobro pactado |
+|**Valores&nbsp;posibles**|Números enteres consecutivos|
+|**Obligatorio**|NO|
+|**Valor&nbsp;por&nbsp;defecto**|Fegora calcula la numeración, basado en las fechas de los abonos|
+|**Ejemplo**|`"numero" : 1`|
+
+### `fecha`
+|||
+|-----|-----|
+|**Descripción**|Fecha pactada para el abono. |
+|**Valores&nbsp;posibles**|Fecha futura, en formto `yyyy-MM-dd`|
+|**Obligatorio**|**SI**|
+|**Valor&nbsp;por&nbsp;defecto**||
+|**Ejemplo**|`"fecha" : "2019-06-25"`|
 
 
 # Catálogos y referencias adicionales
