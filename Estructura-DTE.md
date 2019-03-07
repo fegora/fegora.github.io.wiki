@@ -32,7 +32,7 @@ A continuación se hace una descripción de los campos a enviar del DTE
 ### `esExentoIva`
 |||
 |-----|-----|
-|**Descripción**|Indica si el documento está o no exento de IVA. Esta configuración la toma de la información de la cuenta. Pero si se indica en la llamada, el valor indicado es el que se toma. Si este campo es `true`, también debe incluir el campo [`motivoExcencionIva`](#motivoExencionIva) |
+|**Descripción**|Indica si el documento está o no exento de IVA. Esta configuración la toma de la información de la cuenta. Pero si se indica en la llamada, el valor indicado es el que se toma. Si el valor de este campo es `true`, también debe incluir el campo [`motivoExcencionIva`](#motivoExencionIva) |
 |**Valores&nbsp;posibles**|`true` / `false`|
 |**Obligatorio**|NO|
 |**Valor por&nbsp;defecto**|El valor configurado en la cuenta.|
@@ -41,7 +41,7 @@ A continuación se hace una descripción de los campos a enviar del DTE
 ### `motivoExencionIva`
 |||
 |-----|-----|
-|**Descripción**|Indica si el documento es exento del impuesto IVA. Si el valor del campo [`esExentoIva`](esExentoIva) es `true`, debe incluir el `motivoExcencionIva` obligatoriamente |
+|**Descripción**|Indica si el documento es exento del impuesto IVA. Si el valor del campo [`esExentoIva`](#esExentoIva) es `true`, debe incluir el `motivoExcencionIva` obligatoriamente |
 |**Valores&nbsp;posibles**|Uno de los códigos de exención de la tabla [Motivos de excención de IVA](#motivos-de-excención-de-iva)|
 |**Obligatorio**|NO|
 |**Valor por&nbsp;defecto**|Si la cuenta tiene la configuración `exentoIva`, este campo toma ese valor.|
