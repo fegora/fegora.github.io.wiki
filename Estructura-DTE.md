@@ -2,7 +2,7 @@
 
 A continuación se hace una descripciónde los campos a enviar del DTE
 
-## `tipo`
+### `tipo`
 |||
 |-----:|-----|
 |**Descripción**|Tipo de documento a crear. |
@@ -38,7 +38,7 @@ A continuación se hace una descripciónde los campos a enviar del DTE
 |**Valor&nbsp;por&nbsp;defecto**||
 |**Ejemplo**|`"idDteOriginal" : "A3F92542-FB03-47C4-BFC4-FC1BF27E93BD"`|
 
-## `items[]`
+### `items[]`
 |||
 |-----|-----|
 |**Descripción**|Listado de items (detalle de productos) del documento. **Debe haber por lo menos un item** en el documento. Más adelante se describe la estructura de un [Item](#Item). |
