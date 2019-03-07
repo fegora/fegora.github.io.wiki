@@ -11,7 +11,7 @@ A continuación se hace una descripciónde los campos a enviar del DTE
 |**Valor&nbsp;por&nbsp;defecto**|`"factura"`|
 |**Ejemplo**|`"tipo" : "facturaEspecial"`|
 
-## `moneda`
+### `moneda`
 |||
 |-----|-----|
 |**Descripción**|Moneda del documento. |
@@ -20,7 +20,7 @@ A continuación se hace una descripciónde los campos a enviar del DTE
 |**Valor&nbsp;por&nbsp;defecto**|`"GTQ"`|
 |**Ejemplo**|`"moneda" : "USD"`|
 
-## `fechaEmision`
+### `fechaEmision`
 |||
 |-----|-----|
 |**Descripción**|Fecha de emisión del documento. |
@@ -29,7 +29,7 @@ A continuación se hace una descripciónde los campos a enviar del DTE
 |**Valor por&nbsp;defecto**|La fecha actual en la que se reciba la petición|
 |**Ejemplo**|`"fecha" : "2019-03-06"` <br/>`"fecha" : "2019-03-06T08:22"` <br/>`"fecha" : "2019-03-06T08:22:26"`|
 
-## `idDteOriginal`
+### `idDteOriginal`
 |||
 |-----|-----|
 |**Descripción**|Identificador del documento original (emitido anteriormente) al que hace referencia este documento. Este campo es **requerido** sólamente cuando el campo `tipo` es: `notaCredito` o `notaDebito`. |
@@ -47,12 +47,34 @@ A continuación se hace una descripciónde los campos a enviar del DTE
 |**Valor&nbsp;por&nbsp;defecto**||
 |**Ejemplo**|`"items" : [ {...}]`|
 
+### `receptor`
+|||
+|-----|-----|
+|**Descripción**|Nodo que contiene la información del receptor del documento. |
+|**Obligatorio**|**SI**|
+|**Ejemplo**|`"receptor" : {...}`|
 
-| `items[]` | Listado de items (detalle de productos) del documento. **Debe haber por lo menos un item** en el documento. Más adelante se describe la estructura de un item. | **SI**  | | `"items" : [ {...}]` |
-| `receptor` | Nodo que contiene la información del receptor del documento. | **SI**  | | `"receptor" : {...}` |
-| `receptor.id` | Identificador del cliente. En general acá debe incluir el **NIT** del receptor. En caso de ser un extranjero, se considera válido el número de pasaporte. En último caso, se aceptará el valor `"CF"` | **SI**  | | `"id" : "2525124K"` |
-| `receptor.nombre` | Nombre del receptor. | **SI**  |  | `"nombre" : "Distribuidora DeTodo, Sociedad Anonima"` |
-| `receptor.direccionCorreoElectronico` | Dirección de correo electrónico del Receptor. | NO  |  | `"direccionCorreoElectronico" : "info@distribuidoradetodo.com"` |
+### `receptor.id`
+|||
+|-----|-----|
+|**Descripción**|Identificador del cliente. En general acá debe incluir el **NIT** del receptor. En caso de ser un extranjero, se considera válido el número de pasaporte. En último caso, se aceptará el valor `"CF"`. |
+|**Obligatorio**|**SI**|
+|**Ejemplo**|`"id" : "2525124K"`|
+
+### `receptor.nombre`
+|||
+|-----|-----|
+|**Descripción**|Nombre del receptor. |
+|**Obligatorio**|**SI**|
+|**Ejemplo**|`"nombre" : "Distribuidora DeTodo, Sociedad Anonima"`|
+
+### `receptor.direccionCorreoElectronico`
+|||
+|-----|-----|
+|**Descripción**|Dirección de correo electrónico del Receptor. |
+|**Obligatorio**|NO|
+|**Ejemplo**|`"direccionCorreoElectronico" : "info@distribuidoradetodo.com"`|
+
 
 # Item
 A continuación se describe la estructura de un *item*. Los items son los objetos que se encuentran en el nodo `items` del DTE.
