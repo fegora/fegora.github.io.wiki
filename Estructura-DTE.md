@@ -76,7 +76,7 @@ A continuación se hace una descripciónde los campos a enviar del DTE
 |**Ejemplo**|`"direccionCorreoElectronico" : "info@distribuidoradetodo.com"`|
 
 
-# Item
+## Item
 A continuación se describe la estructura de un *item*. Los items son los objetos que se encuentran en el nodo `items` del DTE.
 
 | Campo | Descripción | Obligatorio | Valor por defecto | Ejemplo (s) |
