@@ -176,7 +176,7 @@ A continuación se detallan los campos de un objeto dirección
 |**Ejemplo**|`"direccion" : "8a Calle 8-54 Zona 21"`|
 
 
-#Catálogos y referencias adicionales
+# Catálogos y referencias adicionales
 
 ## Motivos de Excención de IVA
 La siguiente tabla muestra los posibles valores a indicar para la exención de IVA:
