@@ -1,6 +1,6 @@
 ## Dte (Documento Tributario Electrónico)
 
-A continuación se hace una descripciónde los campos a enviar del DTE
+A continuación se hace una descripción de los campos a enviar del DTE
 
 ### `tipo`
 |||
@@ -54,26 +54,33 @@ A continuación se hace una descripciónde los campos a enviar del DTE
 |**Obligatorio**|**SI**|
 |**Ejemplo**|`"receptor" : {...}`|
 
-### `receptor.id`
+#### `receptor.id`
 |||
 |-----|-----|
 |**Descripción**|Identificador del cliente. En general acá debe incluir el **NIT** del receptor. En caso de ser un extranjero, se considera válido el número de pasaporte. En último caso, se aceptará el valor `"CF"`. |
 |**Obligatorio**|**SI**|
 |**Ejemplo**|`"id" : "2525124K"`|
 
-### `receptor.nombre`
+#### `receptor.nombre`
 |||
 |-----|-----|
 |**Descripción**|Nombre del receptor. |
 |**Obligatorio**|**SI**|
 |**Ejemplo**|`"nombre" : "Distribuidora DeTodo, Sociedad Anonima"`|
 
-### `receptor.direccionCorreoElectronico`
+#### `receptor.direccionCorreoElectronico`
 |||
 |-----|-----|
 |**Descripción**|Dirección de correo electrónico del Receptor. |
 |**Obligatorio**|NO|
 |**Ejemplo**|`"direccionCorreoElectronico" : "info@distribuidoradetodo.com"`|
+
+#### `receptor.direccion`
+|||
+|-----|-----|
+|**Descripción**|Objeto que contiene la dirección del receptor. |
+|**Obligatorio**|NO|
+|**Ejemplo**|`"direccion" : "{...}"`|
 
 
 ## Item
@@ -102,3 +109,50 @@ A continuación se describe la estructura de un *datoAdicional*. Los datosAdicio
 | `visible` | Indica si este dato adicional debe ser visible en una representación gráfica (pdf, impresión). | NO  | `false` | `"visible" : true` |
 
 
+## `direccion`
+A continuación se detallan los campos de un objeto dirección
+
+### `pais`
+|||
+|-----|-----|
+|**Descripción**|Código del país de la dirección del receptor. |
+|**Valores&nbsp;posibles**|El código de país, según [ISO 3266](https://www.iban.com/country-codes) de 2 caracteres. |
+|**Obligatorio**|NO|
+|**Valor&nbsp;por&nbsp;defecto**|`"GT"`|
+|**Ejemplo**|`"pais" : "HN"`|
+
+### `codigoPostal`
+|||
+|-----|-----|
+|**Descripción**|Código postal de la dirección del receptor. |
+|**Valores&nbsp;posibles**|Un array de objetos tipo `item`|
+|**Obligatorio**|**SI**|
+|**Valor&nbsp;por&nbsp;defecto**||
+|**Ejemplo**|`"codigoPostal" : "01001"`|
+
+### `departamento`
+|||
+|-----|-----|
+|**Descripción**|Departamento de la dirección del receptor. |
+|**Valores&nbsp;posibles**|Un nombre de departamento válido del país del receptor.|
+|**Obligatorio**|NO|
+|**Valor&nbsp;por&nbsp;defecto**|Guatemala|
+|**Ejemplo**|`"departamento" : "Izabal"`|
+
+### `municipio`
+|||
+|-----|-----|
+|**Descripción**|Municipio de la dirección del receptor. |
+|**Valores&nbsp;posibles**|Un nombre de municipio válido del departamento del país del receptor.|
+|**Obligatorio**|NO|
+|**Valor&nbsp;por&nbsp;defecto**|Guatemala|
+|**Ejemplo**|`"municipio" : "Mixco"`|
+
+### `direccion`
+|||
+|-----|-----|
+|**Descripción**|Dirección específica del receptor. |
+|**Valores&nbsp;posibles**|La dirección válida del receptor.|
+|**Obligatorio**|NO|
+|**Valor&nbsp;por&nbsp;defecto**|Ciudad|
+|**Ejemplo**|`"direccion" : "8a Calle 8-54 Zona 21"`|
