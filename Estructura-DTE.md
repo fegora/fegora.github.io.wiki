@@ -29,6 +29,24 @@ A continuación se hace una descripción de los campos a enviar del DTE
 |**Valor por&nbsp;defecto**|La fecha actual en la que se reciba la petición|
 |**Ejemplo**|`"fecha" : "2019-03-06"` <br/>`"fecha" : "2019-03-06T08:22"` <br/>`"fecha" : "2019-03-06T08:22:26"`|
 
+### `esExentoIva`
+|||
+|-----|-----|
+|**Descripción**|Indica si el documento es exento del impuesto IVA. |
+|**Valores&nbsp;posibles**|`true` / `false`|
+|**Obligatorio**|NO|
+|**Valor por&nbsp;defecto**|Si la cuenta tiene la configuración `exentoIva`, este campo toma ese valor.|
+|**Ejemplo**|`exentoIva : true`|
+
+### `motivoExencionIva`
+|||
+|-----|-----|
+|**Descripción**|Si el campo `esExentoIva` es `true`, este campo indica el motivo de la excención de IVA. |
+|**Valores&nbsp;posibles**||
+|**Obligatorio**|NO|
+|**Valor por&nbsp;defecto**|Si la cuenta tiene la configuración `exentoIva`, este campo toma ese valor.|
+|**Ejemplo**|`exentoIva : true`|
+
 ### `idDteOriginal`
 |||
 |-----|-----|
@@ -78,7 +96,7 @@ A continuación se hace una descripción de los campos a enviar del DTE
 #### `receptor.direccion`
 |||
 |-----|-----|
-|**Descripción**|Objeto que contiene la dirección del receptor. |
+|**Descripción**|Objeto que contiene la dirección del receptor. Para ver el esquema vaya a [direccion](#direccion) |
 |**Obligatorio**|NO|
 |**Ejemplo**|`"direccion" : "{...}"`|
 
@@ -156,3 +174,15 @@ A continuación se detallan los campos de un objeto dirección
 |**Obligatorio**|NO|
 |**Valor&nbsp;por&nbsp;defecto**|Ciudad|
 |**Ejemplo**|`"direccion" : "8a Calle 8-54 Zona 21"`|
+
+## Motivos de Excención de IVA
+La siguiente tabla muestra los posibles valores a indicar para la exención de IVA:
+
+|Código|Descripción|
+|-----|-----|
+|||
+|||
+|||
+|||
+
+
