@@ -1,4 +1,4 @@
-# Dte (Documento Tributario Electrónico)
+## Dte (Documento Tributario Electrónico)
 
 A continuación se hace una descripciónde los campos a enviar del DTE
 
