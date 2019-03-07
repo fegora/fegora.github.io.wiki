@@ -104,7 +104,7 @@ A continuación se hace una descripción de los campos a enviar del DTE
 |||
 |-----|-----|
 |**Descripción**|Listado de abonos pactados para una factura cambiaria. |
-|**Valores&nbsp;posibles**|Un array de objetos tipo `abonoPactado`|
+|**Valores&nbsp;posibles**|Un array de objetos tipo [`abonoPactado`](#abonoPactado)|
 |**Obligatorio**|NO|
 |**Valor&nbsp;por&nbsp;defecto**||
 |**Ejemplo**|`"abonosPactados" : [ {...}]`|
@@ -185,7 +185,8 @@ A continuación se detallan los campos de un objeto dirección
 |**Ejemplo**|`"direccion" : "8a Calle 8-54 Zona 21"`|
 
 
-## `abonoPactado`
+
+## abonoPactado
 A continuación se muestran las propiedades disponibles para el objeto `abonoPactado`. Este objeto se utiliza en la propiedad [abonosPactados](#abonosPactados) del DTE. 
 
 ### `numero`
@@ -205,6 +206,15 @@ A continuación se muestran las propiedades disponibles para el objeto `abonoPac
 |**Obligatorio**|**SI**|
 |**Valor&nbsp;por&nbsp;defecto**||
 |**Ejemplo**|`"fecha" : "2019-06-25"`|
+
+### `monto`
+|||
+|-----|-----|
+|**Descripción**|monto del abono. |
+|**Valores&nbsp;posibles**|Valor decimal, mayor a cero y no mayor del total del documento|
+|**Obligatorio**|**SI**|
+|**Valor&nbsp;por&nbsp;defecto**||
+|**Ejemplo**|`"monto" : 500`|
 
 
 # Catálogos y referencias adicionales
