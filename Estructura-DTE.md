@@ -109,6 +109,15 @@ A continuación se hace una descripción de los campos a enviar del DTE
 |**Valor&nbsp;por&nbsp;defecto**||
 |**Ejemplo**|`"abonosPactados" : [ {...}]`|
 
+### `datosAdicionales[]`
+|||
+|-----:|-----|
+|**Descripción**|Array de objetos de tipo [datoAdicional](#dato-adicional) que desee incluir en el DTE. Más adelante se describe la estructura de un dato adicional.|
+|**Obligatorio**|NO|
+|**Valor&nbsp;por&nbsp;defecto**||
+|**Ejemplo**|`"datosAdicionales" : [{...}]`|
+
+
 
 ## Item
 A continuación se describe la estructura de un *item*. Los items son los objetos que se encuentran en el nodo [`items`](#items) del DTE.
@@ -172,6 +181,8 @@ A continuación se describe la estructura de un *item*. Los items son los objeto
 |**Obligatorio**|NO|
 |**Valor&nbsp;por&nbsp;defecto**||
 |**Ejemplo**|`"datosAdicionales" : [{...}]`|
+
+
 
 ## Dato Adicional
 A continuación se describe la estructura de un *datoAdicional*. Los datosAdicionales son los objetos que se encuentran en el nodo `datosAdiciones` del DTE o bien de un ITEM en particular.
