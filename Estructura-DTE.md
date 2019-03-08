@@ -185,14 +185,44 @@ A continuación se describe la estructura de un *item*. Los items son los objeto
 
 
 ## Dato Adicional
-A continuación se describe la estructura de un *datoAdicional*. Los datosAdicionales son los objetos que se encuentran en el nodo `datosAdiciones` del DTE o bien de un ITEM en particular.
+A continuación se describe la estructura de un *datoAdicional*. Los datosAdicionales son los objetos que se encuentran en el nodo `datosAdiciones` del [DTE](#datosAdicionales) o bien de un [ITEM](#datosAdicionales-1) en particular.
 
-| Campo | Descripción | Obligatorio | Valor por defecto | Ejemplo (s) |
-| ------ | ------ | :------: | :------: | ------ |
-| `nombre` | Nombre del dato adicional. Este nombre es utilizado por usted o por Fegora para identificar o encontrar el valor. | **SI**  |  | `"nombre" : "IdProductoSAP"` |
-| `valor` | Valor del dato adicional que desea almacenar para el DTE o ITEM. | **SI**  |  | `"valor" : "GTR24-123-4"` |
-| `etiqueta` | Etiqueta que desee que se muestre eventualmente en una representación gráfica (pdf, impresión). | NO  |  | `"etiqueta" : "Código de Producto SAP"` |
-| `visible` | Indica si este dato adicional debe ser visible en una representación gráfica (pdf, impresión). | NO  | `false` | `"visible" : true` |
+
+### `nombre`
+|||
+|-----:|-----|
+|**Descripción**|Nombre del dato adicional. Este nombre es utilizado por usted o por Fegora para identificar o encontrar el valor.|
+|**Valores&nbsp;posibles**|Cadena de caracteres de longitud máxima 500|
+|**Obligatorio**|**SI**|
+|**Valor&nbsp;por&nbsp;defecto**||
+|**Ejemplo**|`"nombre" : "Info Pago"` <br/>`"nombre" : "IdProductoSAP"`|
+
+### `valor`
+|||
+|-----:|-----|
+|**Descripción**|Valor del dato adicional que desea almacenar para el DTE o ITEM.|
+|**Valores&nbsp;posibles**|Cadena de caracteres de longitud máxima 10,000|
+|**Obligatorio**|**SI**|
+|**Valor&nbsp;por&nbsp;defecto**||
+|**Ejemplo**|`"valor" : "GTR24-123-4"` <br/>`"valor" : "Realiza su pago en Bancos ... #cuenta.... etc..."`|
+
+### `etiqueta`
+|||
+|-----:|-----|
+|**Descripción**|Etiqueta que desee que se muestre eventualmente en una representación gráfica (pdf, impresión).|
+|**Valores&nbsp;posibles**|Cadena de caracteres de longitud máxima 500|
+|**Obligatorio**|NO|
+|**Valor&nbsp;por&nbsp;defecto**||
+|**Ejemplo**|`"etiqueta" : "Código de Producto SAP"` <br/>`"etiqueta" : "Información de Pago"`|
+
+### `visible`
+|||
+|-----:|-----|
+|**Descripción**|Indica si este dato adicional debe ser visible en una representación gráfica (pdf, impresión).|
+|**Valores&nbsp;posibles**|`true`, `false`|
+|**Obligatorio**|NO|
+|**Valor&nbsp;por&nbsp;defecto**|`false`|
+|**Ejemplo**|`"visible" : true`|
 
 
 ## `direccion`
