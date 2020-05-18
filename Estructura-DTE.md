@@ -313,7 +313,7 @@ La siguiente tabla muestra los posibles valores a indicar para la exención de I
 
 |Código|Texto|Descripcion|
 |-----|-----|Exportaciones. Cuando el vendedor exporta bienes o servicios.|
-|`LEY_IVA_ART7_NUM2`|Exenta del IVA (art. 7 núm. 2 Ley del IVA)|Servicios que presten las instituciones fiscalizadas por la Superintendencia de Bancos y las bolsas de valores autorizadas para operar en el país.|
+|`LEY_IVA_ART7_NUM2`|Exenta del IVA (art. 7 núm. 2 Ley del IVA)|
 |`LEY_IVA_ART7_NUM4`|Exenta del IVA (art. 7 núm. 4 Ley del IVA)|
 |`LEY_IVA_ART7_NUM5`|Exenta del IVA (art. 7 núm. 5 Ley del IVA)|
 |`LEY_IVA_ART7_NUM9`|Exenta del IVA (art. 7 núm. 9 Ley del IVA)|
