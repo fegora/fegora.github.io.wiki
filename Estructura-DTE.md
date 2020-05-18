@@ -325,6 +325,14 @@ La siguiente tabla muestra los posibles valores a indicar para la exención de I
 |`LEY_IVA_ART55`|Esta factura no incluye IVA (art. 55 Ley del IVA)|
 |`DEC_29_89`|No afecta al IVA (Decreto 29-89 Ley de Maquila)|
 |`DEC_65_89`|No afecta al IVA (Decreto 65-89 Ley de Zonas Francas)|
+|`LEY_IVA_ART7_NUM12`|Exenta del IVA (art. 7 num. 12, Ley del IVA)|
+|``||
+|``||
+|``||
+|``||
+|``||
+|``||
+|``||
 
 
 
