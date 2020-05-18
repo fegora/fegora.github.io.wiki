@@ -311,8 +311,8 @@ A continuación se muestran las propiedades disponibles para el objeto `abonoPac
 ## Motivos de Excención de IVA
 La siguiente tabla muestra los posibles valores a indicar para la exención de IVA:
 
-|Código|Texto|Descripcion|
-|-----|-----|Exportaciones. Cuando el vendedor exporta bienes o servicios.|
+|Código|Texto|
+|-----|-----|
 |`LEY_IVA_ART7_NUM2`|Exenta del IVA (art. 7 núm. 2 Ley del IVA)|
 |`LEY_IVA_ART7_NUM4`|Exenta del IVA (art. 7 núm. 4 Ley del IVA)|
 |`LEY_IVA_ART7_NUM5`|Exenta del IVA (art. 7 núm. 5 Ley del IVA)|
