@@ -311,9 +311,9 @@ A continuación se muestran las propiedades disponibles para el objeto `abonoPac
 ## Motivos de Excención de IVA
 La siguiente tabla muestra los posibles valores a indicar para la exención de IVA:
 
-|Código|Descripción|
-|-----|-----|
-|`LEY_IVA_ART7_NUM2`|Exenta del IVA (art. 7 núm. 2 Ley del IVA)|
+|Código|Texto|Descripcion|
+|-----|-----|Exportaciones. Cuando el vendedor exporta bienes o servicios.|
+|`LEY_IVA_ART7_NUM2`|Exenta del IVA (art. 7 núm. 2 Ley del IVA)|Servicios que presten las instituciones fiscalizadas por la Superintendencia de Bancos y las bolsas de valores autorizadas para operar en el país.|
 |`LEY_IVA_ART7_NUM4`|Exenta del IVA (art. 7 núm. 4 Ley del IVA)|
 |`LEY_IVA_ART7_NUM5`|Exenta del IVA (art. 7 núm. 5 Ley del IVA)|
 |`LEY_IVA_ART7_NUM9`|Exenta del IVA (art. 7 núm. 9 Ley del IVA)|
@@ -326,13 +326,10 @@ La siguiente tabla muestra los posibles valores a indicar para la exención de I
 |`DEC_29_89`|No afecta al IVA (Decreto 29-89 Ley de Maquila)|
 |`DEC_65_89`|No afecta al IVA (Decreto 65-89 Ley de Zonas Francas)|
 |`LEY_IVA_ART7_NUM12`|Exenta del IVA (art. 7 num. 12, Ley del IVA)|
-|``||
-|``||
-|``||
-|``||
-|``||
-|``||
-|``||
-
-
-
+|`LEY_IVA_ART7_NUM6`|Exenta del IVA (art. 7 num. 6 Ley del IVA)|
+|`LEY_IVA_ART7_NUM11`|Exenta del IVA (art. 7 num. 11 Ley del IVA)|
+|`LEY_IVA_ART8_NUM2`|Exenta del IVA (art. 8 num. 2 Ley del IVA)|
+|`LEY_ZOLIC_ART32_C`|Exenta del IVA (art. 32 literal c Ley Orgánica Zolic)|
+|`CONTRIBUYENTE_EXENTO`|(Contribuyentes con resoluciones específicas de exención al IVA)|
+|`LEY_IVA_ART3_NUM7`|Exenta del IVA (art. 3 num. 7 Ley del IVA)|
+|`LEY_FORT_EMPRE_ART35`|Aportes (art. 35 Ley de Fortalecimiento al Emprendimiento)|
