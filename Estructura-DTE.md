@@ -333,3 +333,28 @@ La siguiente tabla muestra los posibles valores a indicar para la exención de I
 |`CONTRIBUYENTE_EXENTO`|(Contribuyentes con resoluciones específicas de exención al IVA)|
 |`LEY_IVA_ART3_NUM7`|Exenta del IVA (art. 3 num. 7 Ley del IVA)|
 |`LEY_FORT_EMPRE_ART35`|Aportes (art. 35 Ley de Fortalecimiento al Emprendimiento)|
+
+
+## Tipos de petróleo
+La siguienta tabla se utiliza para indicar el `TIPO_BIEN_PETROLEO`. Cuando un item tiene este datos adicional, se considera que debe aplicarse las reglas de impuestos de petróleo (IDP)
+
+|TIPO_BIEN_PETROLEO|Codigo Unidad Gravable|Nombre Unidad Gravable|Nombre Corto|Tasa|
+|-----|-----|-----|-----|
+|`GASOLINA_SUPERIOR`|1|Gasolina superior|Gasolina superior Q4.70|4.7|
+|`GASOLINA_REGULAR`|2|Gasolina regular|Gasolina regular Q4.60|4.6|
+|`GASOLINA_AVIACION`|3|Gasolina de aviación|Gasolina de aviación|4.7|
+|`DIESEL`|4|Diésel|Diésel Q1.30|1.30|
+|`GAS_OIL`|5|Gas Oil|Gas Oil Q1.30|1.30|
+|`KEROSINA`|6|Kerosina (DPK), (Avjet, turbo fuel)|Kerosina avjet turbo fuel Q0.50|0.50|
+|`NAFTA`|7|Nafta|Nafta Q0.50|0.50|
+|`FUEL_OIL`|8|Fuel Oil (Bunker C)|Fuel Oil (Bunker C) Q0.00|0.00|
+|`GAS_LICUADO_GRANEL`|9|Gas licuado de petróleo a granel|Gas licuado granel Q0.50|0.50|
+|`GAS_LICUADO_CARBURACION`|10|Gas licuado petróleo carburación|Gas licuado carburación Q0.50|0.50|
+|`PETROLEO_CRUDO`|11|Petróleo crudo usado como combustible|Petróleo crudo combustible Q0.00|0.00|
+|`OTROS`|12|Otros combustibles derivados del petróleo|Otros combustibles Q0.00|0.00|
+|`ASFALTOS`|13|Asfaltos|Asfaltos Q0.00|0.00|
+
+
+
+
+
