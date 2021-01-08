@@ -339,7 +339,7 @@ La siguiente tabla muestra los posibles valores a indicar para la exención de I
 La siguienta tabla se utiliza para indicar el `TIPO_BIEN_PETROLEO`. Cuando un item tiene este datos adicional, se considera que debe aplicarse las reglas de impuestos de petróleo (IDP)
 
 |TIPO_BIEN_PETROLEO|Codigo Unidad Gravable|Nombre Unidad Gravable|Nombre Corto|Tasa|
-|-----|-----|-----|-----|
+|-----|-----|-----|-----|-----|
 |`GASOLINA_SUPERIOR`|1|Gasolina superior|Gasolina superior Q4.70|4.7|
 |`GASOLINA_REGULAR`|2|Gasolina regular|Gasolina regular Q4.60|4.6|
 |`GASOLINA_AVIACION`|3|Gasolina de aviación|Gasolina de aviación|4.7|
@@ -353,8 +353,3 @@ La siguienta tabla se utiliza para indicar el `TIPO_BIEN_PETROLEO`. Cuando un it
 |`PETROLEO_CRUDO`|11|Petróleo crudo usado como combustible|Petróleo crudo combustible Q0.00|0.00|
 |`OTROS`|12|Otros combustibles derivados del petróleo|Otros combustibles Q0.00|0.00|
 |`ASFALTOS`|13|Asfaltos|Asfaltos Q0.00|0.00|
-
-
-
-
-
