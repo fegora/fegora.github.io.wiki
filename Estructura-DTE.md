@@ -333,6 +333,10 @@ La siguiente tabla muestra los posibles valores a indicar para la exención de I
 |`CONTRIBUYENTE_EXENTO`|(Contribuyentes con resoluciones específicas de exención al IVA)|
 |`LEY_IVA_ART3_NUM7`|Exenta del IVA (art. 3 num. 7 Ley del IVA)|
 |`LEY_FORT_EMPRE_ART35`|Aportes (art. 35 Ley de Fortalecimiento al Emprendimiento)|
+|`OTROS_CARGOS_NO_SUJETOS_IVA`|Cargos e impuestos no sujetos a IVA (Aerolíneas)|
+|`FACT_ORIGEN_NO_INC_IVA`|Factura origen no incluye IVA|
+|`LEY_IVA_ART7_NUM3`|Exenta del IVA (art. 7, numeral 3, literal c, Ley del IVA)|
+|`SERVICIOS_NO_AFECTOS`|No afecto al IVA (Fuera del hecho generador art. 3, 7 y 8, Ley del IVA)|
 
 
 ## Tipos de petróleo
