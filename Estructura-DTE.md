@@ -337,6 +337,11 @@ La siguiente tabla muestra los posibles valores a indicar para la exención de I
 |`FACT_ORIGEN_NO_INC_IVA`|Factura origen no incluye IVA|
 |`LEY_IVA_ART7_NUM3`|Exenta del IVA (art. 7, numeral 3, literal c, Ley del IVA)|
 |`SERVICIOS_NO_AFECTOS`|No afecto al IVA (Fuera del hecho generador art. 3, 7 y 8, Ley del IVA)|
+|`VENTAS_ZOLIC`|Exenta del IVA (art. 31 Dec. 22-73 Ley Orgánica Zolic)|
+|``||
+|``||
+|``||
+|``||
 
 
 ## Tipos de petróleo
