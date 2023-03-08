@@ -337,14 +337,14 @@ La siguiente tabla muestra los posibles valores a indicar para la exención de I
 |`FACT_ORIGEN_NO_INC_IVA`|Factura origen no incluye IVA|
 |`LEY_IVA_ART7_NUM3`|Exenta del IVA (art. 7, numeral 3, literal c, Ley del IVA)|
 |`SERVICIOS_NO_AFECTOS`|No afecto al IVA (Fuera del hecho generador art. 3, 7 y 8, Ley del IVA)|
-|`VENTAS_ZOLIC`|Exenta del IVA (art. 31 Dec. 22-73 Ley Orgánica Zolic)|
-|`BOLETOS_AEREOS_DECRETO_312022`|Exenta del IVA (art. 4 Dec. 31-2022 Ley de Fom. del Trab. Temp. en el Extranjero)|
-|`PRIMERA_VENTA_VEHICULO_ELECTRICO`|Exenta del IVA (art. 7 literal 'a' Dec. 40-2022 Ley Inc. Mov. Eléctrica)|
-|`PRIMERA_VENTA_VEHICULO_HIBRIDO`|Exenta del IVA (art. 7 literal 'c' Dec. 40-2022 Ley Inc. Mov. Eléctrica)|
-|`PRIMERA_VENTA_TELEFERICO_O_SIMILAR`|Exenta del IVA (art. 7 literal 'd' Dec. 40-2022 Ley Inc. Mov. Eléctrica)|
-|`SERVICIO_TRANSPORTE_ELECTRICO_O_HIBRIDO`|Exenta del IVA (art. 7 literal 'g' Dec. 40-2022 Ley Inc. Mov. Eléctrica)|
-|`PRIMERA_VENTA_COMPONENTES_VEHICULO_ELECTRICO_O_HIBRIDO`|Exenta del IVA (art. 7 literal 'h' o 'i' Dec. 402022 Ley Inc. Mov. Eléctrica)|
-|`CONTRATOS_LEASING_ARRENDAMIENTO_VEHICULO_ELECTRICO_O_HIBRIDO`|Exenta del IVA (art. 8 Dec. 40-2022 Ley Inc. Mov. Eléctrica|
+|`LEY_ZOLIC_ART31`|Exenta del IVA (art. 31 Dec. 22-73 Ley Orgánica Zolic)|
+|`LEY_IVA_ART4`|Exenta del IVA (art. 4 Dec. 31-2022 Ley de Fom. del Trab. Temp. en el Extranjero)|
+|`LEY_IVA_ART7_A`|Exenta del IVA (art. 7 literal 'a' Dec. 40-2022 Ley Inc. Mov. Eléctrica)|
+|`LEY_IVA_ART7_C`|Exenta del IVA (art. 7 literal 'c' Dec. 40-2022 Ley Inc. Mov. Eléctrica)|
+|`LEY_IVA_ART7_D`|Exenta del IVA (art. 7 literal 'd' Dec. 40-2022 Ley Inc. Mov. Eléctrica)|
+|`LEY_IVA_ART7_G`|Exenta del IVA (art. 7 literal 'g' Dec. 40-2022 Ley Inc. Mov. Eléctrica)|
+|`LEY_IVA_ART7_H_I`|Exenta del IVA (art. 7 literal 'h' o 'i' Dec. 402022 Ley Inc. Mov. Eléctrica)|
+|`LEY_IVA_ART8`|Exenta del IVA (art. 8 Dec. 40-2022 Ley Inc. Mov. Eléctrica|
 
 ## Tipos de petróleo
 La siguienta tabla se utiliza para indicar el `TIPO_BIEN_PETROLEO`. Cuando un item tiene este datos adicional, se considera que debe aplicarse las reglas de impuestos de petróleo (IDP)
